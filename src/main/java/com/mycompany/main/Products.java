@@ -95,12 +95,16 @@ public class Products {
             warranty = "2 Years";
         }
 
-        System.out.print("Enter Product Price: ");
+        System.out.print("Enter Product Price: R");
         double price = input.nextDouble();
 
         System.out.print("Enter Stock Level: ");
         int stock = input.nextInt();
         input.nextLine();
+        
+        System.out.print("Enter Product Supplier: ");
+        String supplier = input.nextLine();
+        
 
         ReportData product = new ReportData(
                 code,
@@ -108,7 +112,8 @@ public class Products {
                 category,
                 warranty,
                 price,
-                stock);
+                stock,
+                supplier);
 
         productList.add(product);
 
@@ -131,13 +136,13 @@ public class Products {
 
                 System.out.println("\nProduct Found");
                 System.out.println("------------------------");
-                System.out.println("Code: " + product.getProductCode());
-                System.out.println("Name: " + product.getProductName());
-                System.out.println("Category: " + product.getProductCategory());
-                System.out.println("Warranty: " + product.getProductWarranty());
-                System.out.println("Price: R" + product.getProductPrice());
-                System.out.println("Stock: " + product.getStockLevel());
-
+                System.out.println("Code: "     +     product.getProductCode());
+                System.out.println("Name: "     +     product.getProductName());
+                System.out.println("Category: " +     product.getProductCategory());
+                System.out.println("Warranty: " +     product.getProductWarranty());
+                System.out.println("Price: R"   +     product.getProductPrice());
+                System.out.println("Stock: "    +     product.getStockLevel());
+                System.out.println("Supplier: " +     product.getSupplier());
                 found = true;
                 break;
             }
@@ -218,7 +223,7 @@ public class Products {
 
                     case 2:
 
-                        System.out.print("Enter New Price: ");
+                        System.out.print("Enter New Price: R");
                         product.setProductPrice(input.nextDouble());
                         input.nextLine();
 
@@ -265,9 +270,9 @@ public class Products {
             System.out.println("Product Name : " + product.getProductName());
             System.out.println("Category     : " + product.getProductCategory());
             System.out.println("Warranty     : " + product.getProductWarranty());
-            System.out.println("Price        : R" + product.getProductPrice());
+            System.out.println("Price        : R"+ product.getProductPrice());
             System.out.println("Stock Level  : " + product.getStockLevel());
-
+            System.out.println("Supplier     :"  + product.getSupplier());
         }
 
         System.out.println("-----------------------------------");
