@@ -15,14 +15,14 @@ public class ReportData {
     private String productWarranty;
     private double productPrice;
     private int stockLevel;
-
+    private String Supplier;
     public ReportData() {
 
     }
 
     public ReportData(String productCode, String productName,
             String productCategory, String productWarranty,
-            double productPrice, int stockLevel) {
+            double productPrice, int stockLevel , String Supplier) {
 
         this.productCode = productCode;
         this.productName = productName;
@@ -30,6 +30,7 @@ public class ReportData {
         this.productWarranty = productWarranty;
         this.productPrice = productPrice;
         this.stockLevel = stockLevel;
+        this.Supplier = Supplier;
     }
 
     public String getProductCode() {
@@ -79,5 +80,11 @@ public class ReportData {
     public void setStockLevel(int stockLevel) {
         this.stockLevel = stockLevel;
     }
-
+    
+    public String getSupplier(){
+        return Supplier;
+    }
+   public void setSupplier(String Supplier){
+       this.Supplier = Supplier;
+   }
 }
